@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/nzinga.png" alt="NZINGA" width="240">
+</p>
+
 NZINGA
 Authorized Open-Source Intelligence Framework
 
